@@ -1,0 +1,14 @@
+# Fichiers de données à ignorer
+
+# Données brutes de Kaggle
+data/Loan_Default.csv
+
+# Données traitées et temporaires générées par les notebooks
+data/preprocessed_df.csv
+
+# Fichiers de checkpoint pour les notebooks (générés automatiquement)
+.ipynb_checkpoints/
+
+# Fichiers temporaires ou de cache de Python et de l'IDE
+__pycache__/
+.vscode/
